@@ -4,24 +4,29 @@
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-Я — Python-разработчик с 4-летним опытом работы, специализируюсь на бэкенд-разработке и создаю надёжные, производительные веб-приложения. 
+Я — Python backend-разработчик, 6 лет в коммерческой разработке. Создаю надёжные и производительные веб-приложения на Django/DRF.
 
 <p align="center">
   <img src="https://media.giphy.com/media/i4MAH84pqe2m2aVojc/giphy.gif" width="300"/>
 </p>
 
 ### 💼 Чем я занимаюсь
-- 📊 Разрабатываю системы управления сотрудниками и структурой организаций, используя Python и Django.
-- ⚙️ Оптимизирую функционал для обработки и управления запросами, REST API с помощью Django REST Framework.
+- 📊 Ключевой разработчик HRM — SaaS-платформы управления персоналом для компаний на 100–500+ сотрудников (Django, DRF, PostgreSQL, Celery, Redis).
+- ⚡ Ускорил тяжёлые отчёты в 8–10 раз (~5 с → 0,5 с): устранил N+1, добавил индексы PostgreSQL, вынес агрегации в Celery с кэшем в Redis.
+- 🔐 Построил объектный RBAC на 4 роли через кастомные permission-классы DRF.
 - 🤖 Создаю Telegram-ботов, пишу скрипты для автоматизации и работаю с данными (SQL, PostgreSQL).
 - 📈 Работал над проектами, связанными с учётом запросов в электронном правительстве, настройкой вебхуков и обработкой логов.
 
 ### 🛠️ Мой стек технологий
 - **Языки:** Python 🐍
-- **Фреймворки:** Django, Django REST Framework
-- **Базы данных:** PostgreSQL 🐘
+- **Фреймворки:** Django, Django REST Framework, FastAPI
+- **Базы данных:** PostgreSQL 🐘, Redis
+- **Очереди и фоновые задачи:** Celery, RabbitMQ
 - **Контейнеризация:** Docker 🐳
 - **Инструменты:** Git, (GitHub, GitLab)
+
+### 📂 Проект для примера кода
+- [reward_api](https://github.com/khasanovmma/reward_api): отложенные награды на Django, DRF, Celery и Redis. Начисление ровно один раз (`select_for_update`, `F()`, `transaction.on_commit`), есть тесты на параллельную обработку.
 
 ### 💡 Интересы и цели
 - Развитие навыков в асинхронности, многопоточности и архитектуре REST API.
