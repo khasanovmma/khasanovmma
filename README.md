@@ -25,8 +25,9 @@
 - **Контейнеризация:** Docker 🐳
 - **Инструменты:** Git, (GitHub, GitLab)
 
-### 📂 Проект для примера кода
+### 📂 Проекты для примера кода
 - [reward_api](https://github.com/khasanovmma/reward_api): отложенные награды на Django, DRF, Celery и Redis. Начисление ровно один раз (`select_for_update`, `F()`, `transaction.on_commit`), есть тесты на параллельную обработку.
+- [Tree-Structure](https://github.com/khasanovmma/Tree-Structure): оргструктура на Django и MPTT. Открытие отдела занимает не больше 3 SQL-запросов при любом размере дерева, 50 000 сотрудников генерируются за 7,6 с вместо 82,5 с. Есть Docker и CI.
 
 ### 💡 Интересы и цели
 - Развитие навыков в асинхронности, многопоточности и архитектуре REST API.
